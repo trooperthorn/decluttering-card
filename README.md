@@ -1,10 +1,12 @@
 # Decluttering Card
 📝 Reuse multiple times the same card configuration with variables to declutter your config.
 
+<!-- ha-marketplace:exclude-start -->
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
 [![custom_updater][customupdaterbadge]][customupdater]
 [![License][license-shield]](LICENSE.md)
+<!-- ha-marketplace:exclude-end -->
 
 [![Project Maintenance][maintenance-shield]][maintainer]
 
@@ -434,6 +436,7 @@ cards:
 | template | object | **Required** | Name of your template
 | variables | list | **Optional** | List of variables and their values to replace in the template content
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Using HACS
@@ -462,6 +465,7 @@ resources:
   - url: /local/decluttering-card.js
     type: module
 ```
+<!-- ha-marketplace:exclude-end -->
 
 ## Troubleshooting
 
