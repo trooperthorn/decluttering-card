@@ -1,10 +1,12 @@
 # Decluttering Card
 📝 Reuse multiple times the same card configuration with variables to declutter your config.
 
+<!-- ha-marketplace:exclude-start -->
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
 [![custom_updater][customupdaterbadge]][customupdater]
 [![License][license-shield]](LICENSE.md)
+<!-- ha-marketplace:exclude-end -->
 
 [![Project Maintenance][maintenance-shield]][maintainer]
 
@@ -434,9 +436,16 @@ cards:
 | template | object | **Required** | Name of your template
 | variables | list | **Optional** | List of variables and their values to replace in the template content
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
-### Using HACS
+### Using the Marketplace (Home Assistant 2026.11 and later)
+
+Install the card from the Marketplace, which replaces HACS on these versions:
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=trooperthorn&repository=decluttering-card&category=plugin)
+
+### Using HACS (Home Assistant before 2026.11)
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=decluttering-card&category=lovelace)
 
@@ -462,6 +471,7 @@ resources:
   - url: /local/decluttering-card.js
     type: module
 ```
+<!-- ha-marketplace:exclude-end -->
 
 ## Troubleshooting
 
